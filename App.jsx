@@ -4,7 +4,7 @@
  * @module App
  */
 import { useState } from "react";
-import ExpenseList from "./components/ExpenseList";
+import ExpenseList from "./ExpenseList";
 import "./App.css";
 
 /**
