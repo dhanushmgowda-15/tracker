@@ -2,7 +2,7 @@
  * @file Renders the list of expenses or an empty state.
  * @module components/ExpenseList
  */
-import { formatCurrency } from "../utils/format";
+import { formatCurrency } from "./format";
 
 /**
  * Shows each expense, or a prompt to add one when the list is empty.
